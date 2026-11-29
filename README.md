@@ -1,14 +1,14 @@
 # Awesome LLM Agent Frameworks [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
 A curated list of awesome LLM frameworks and agent development tools. If you have a
-suggestion, feel free to open an issue or pull request. (Last updated: 2026-11-22)
+suggestion, feel free to open an issue or pull request. (Last updated: 2026-11-29)
 
 ## Frameworks
 
 - [CrewAI](https://github.com/joaomdmoura/crewAI) - Framework for orchestrating
   role-playing AI agents
 
-  61,153 stars · 9,235 forks · 385 contributors · 1,264 issues · Python · MIT
+  61,345 stars · 9,323 forks · 392 contributors · 1,371 issues · Python · MIT
 
   - Role-based agent design
   - Multi-agent collaboration
@@ -19,7 +19,7 @@ suggestion, feel free to open an issue or pull request. (Last updated: 2026-11-2
 - [Langchain](https://github.com/hwchase17/langchain) - Building applications with LLMs
   through composability
 
-  149,963 stars · 25,154 forks · 467 contributors · 785 issues · Python · MIT
+  150,122 stars · 25,200 forks · 467 contributors · 787 issues · Python · MIT
 
   - Modular and extensible architecture
   - Unified interface for LLMs
@@ -32,7 +32,7 @@ suggestion, feel free to open an issue or pull request. (Last updated: 2026-11-2
 - [Microsoft AutoGen](https://github.com/microsoft/autogen) - Framework for building
   multi-agent conversational systems
 
-  61,957 stars · 9,407 forks · 443 contributors · 1,186 issues · Python · CC-BY-4.0
+  61,964 stars · 9,430 forks · 443 contributors · 1,180 issues · Python · CC-BY-4.0
 
   - Multi-agent architecture
   - Customizable agents
@@ -44,7 +44,7 @@ suggestion, feel free to open an issue or pull request. (Last updated: 2026-11-2
 - [Llama Index](https://github.com/run-llama/llama_index) - Data framework for LLM
   applications
 
-  52,973 stars · 8,610 forks · 476 contributors · 1,521 issues · Python · MIT
+  53,055 stars · 8,671 forks · 476 contributors · 1,624 issues · Python · MIT
 
   - Advanced indexing and retrieval
   - Support for 160+ data sources
@@ -56,7 +56,7 @@ suggestion, feel free to open an issue or pull request. (Last updated: 2026-11-2
 - [Microsoft Semantic Kernel](https://github.com/microsoft/semantic-kernel) -
   Integration framework for AI models
 
-  28,791 stars · 4,866 forks · 447 contributors · 376 issues · C# · MIT
+  28,813 stars · 4,888 forks · 447 contributors · 440 issues · C# · MIT
 
   - Enterprise-grade security
   - Multi-language support
@@ -68,7 +68,7 @@ suggestion, feel free to open an issue or pull request. (Last updated: 2026-11-2
 - [Dify](https://github.com/langgenius/dify) - Open-source framework for LLM
   applications
 
-  161,639 stars · 25,533 forks · 457 contributors · 1,343 issues · Python · NOASSERTION
+  162,075 stars · 25,578 forks · 457 contributors · 1,334 issues · Python · NOASSERTION
 
   - Visual prompt orchestration
   - Long context integration
@@ -79,7 +79,7 @@ suggestion, feel free to open an issue or pull request. (Last updated: 2026-11-2
 
 - [Haystack](https://github.com/deepset-ai/haystack) - End-to-end NLP framework
 
-  27,072 stars · 3,490 forks · 454 contributors · 171 issues · Python · Apache-2.0
+  27,128 stars · 3,530 forks · 454 contributors · 193 issues · Python · Apache-2.0
 
   - Document processing
   - Neural search
@@ -91,7 +91,7 @@ suggestion, feel free to open an issue or pull request. (Last updated: 2026-11-2
 - [Embedchain](https://github.com/embedchain/embedchain) - Framework for ChatGPT-like
   bots
 
-  69,319 stars · 8,244 forks · 407 contributors · 977 issues · Python · Apache-2.0
+  69,605 stars · 8,292 forks · 407 contributors · 1,026 issues · Python · Apache-2.0
 
   - Multi-source data ingestion
   - Automated embedding
@@ -103,7 +103,7 @@ suggestion, feel free to open an issue or pull request. (Last updated: 2026-11-2
 - [SuperAGI](https://github.com/TransformerOptimus/SuperAGI) - Open-source autonomous AI
   agent framework
 
-  17,750 stars · 2,223 forks · 63 contributors · 273 issues · Python · MIT
+  17,756 stars · 2,225 forks · 63 contributors · 271 issues · Python · MIT
 
   - Customizable agent workflows
   - Tool creation framework
@@ -114,7 +114,7 @@ suggestion, feel free to open an issue or pull request. (Last updated: 2026-11-2
 
 - [AGiXT](https://github.com/Josh-XT/AGiXT) - Scalable framework for AI agents
 
-  3,213 stars · 443 forks · 41 contributors · 8 issues · Python · MIT
+  3,212 stars · 445 forks · 41 contributors · 8 issues · Python · MIT
 
   - Multi-provider support
   - Chain of thought processing
@@ -161,7 +161,7 @@ suggestion, feel free to open an issue or pull request. (Last updated: 2026-11-2
 - [Agent Protocol](https://github.com/e2b-dev/agent-protocol) - Unified interface for AI
   agents
 
-  1,458 stars · 189 forks · 14 contributors · 49 issues · Python · MIT
+  1,458 stars · 190 forks · 15 contributors · 49 issues · Python · MIT
 
   - Standardized communication
   - Language-agnostic design
